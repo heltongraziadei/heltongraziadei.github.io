@@ -1,13 +1,13 @@
 ---
 title: "Projected random forests and conformal prediction of circular data"
 collection: publications
-category: submitted
+category: manuscripts
 permalink:  
 excerpt: 
-date: 2024-11-01
-venue:
+date: 2026-08-10
+venue: Knowledge-Based Systems
 slidesurl: 
-paperurl: 'https://arxiv.org/abs/2410.24145'
+paperurl: 'https://www.sciencedirect.com/science/article/pii/S095070512601498X?via%3Dihub'
 citation: 
 authors:
   - "Paulo C. Marques F."
