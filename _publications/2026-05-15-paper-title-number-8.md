@@ -1,13 +1,13 @@
 ---
 title: "Skew-adaptive conformal prediction"
 collection: publications
-category: submitted
+category: manuscripts
 permalink:  
 excerpt: 
-date: 2026-05-15
-venue:
+date: 2026-09-02
+venue: Proceedings of Machine Learning Research
 slidesurl: 
-paperurl: 'https://arxiv.org/abs/2605.16145'
+paperurl: 'https://raw.githubusercontent.com/mlresearch/v329/main/assets/c-marques-f-26a/c-marques-f-26a.pdf'
 citation: 
 authors:
   - "Paulo C. Marques F."
