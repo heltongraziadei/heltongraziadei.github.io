@@ -5,7 +5,7 @@ category: manuscripts
 permalink:  
 excerpt: 
 date: 2026-09-02
-venue:
+venue: Proceedings of Machine Learning Research
 slidesurl: 
 paperurl: 'https://raw.githubusercontent.com/mlresearch/v329/main/assets/r-ramos26a/r-ramos26a.pdf'
 citation: 
