@@ -1,13 +1,13 @@
 ---
 title: "Conformal Prediction via Transported Beta Laws"
 collection: publications
-category: submitted
+category: manuscripts
 permalink:  
 excerpt: 
-date: 2026-05-15
+date: 2026-09-02
 venue:
 slidesurl: 
-paperurl: 'https://arxiv.org/abs/2605.19024'
+paperurl: 'https://raw.githubusercontent.com/mlresearch/v329/main/assets/r-ramos26a/r-ramos26a.pdf'
 citation: 
 authors:
   - "Thiago Rodrigo Ramos"
