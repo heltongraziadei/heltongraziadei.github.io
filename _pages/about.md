@@ -9,7 +9,7 @@ redirect_from:
 
 Hi! I’m an Assistant Professor of Statistics at the Federal University of São Carlos (UFSCar), Brazil. My research interests lie at the intersection of statistical modeling, machine learning, and uncertainty quantification. I teach statistical methods and work on applied research projects, often in time series, biostatistics, and actuarial science. 
 
-If you’re a student interested in research (or a collaborator), feel free to reach out ([helton@ufscar.br](mailto:helton@ufscar.br)).
+If you’re a collaborator (or a student) interested in research, feel free to reach out ([helton@ufscar.br](mailto:helton@ufscar.br)).
 
 ## Research interests
 - Uncertainty quantification and conformal prediction
