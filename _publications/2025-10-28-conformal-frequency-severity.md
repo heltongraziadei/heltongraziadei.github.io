@@ -2,7 +2,7 @@
 title: "Conformal prediction for frequency-severity modeling"
 collection: publications
 category: manuscripts
-permalink: /publication/2009-10-01-paper-title-number-1
+permalink: 
 excerpt: 
 date: 2025-10-28
 venue: 'Journal of Applied Statistics'
