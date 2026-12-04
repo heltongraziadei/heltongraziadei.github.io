@@ -1,0 +1,29 @@
+"COPA":
+  url: https://proceedings.mlr.press/v329/
+  color: "#00369f"
+
+"KBS":
+  url: https://www.sciencedirect.com/journal/knowledge-based-systems
+  color: "#00796b"
+
+"JAS":
+  url: https://www.tandfonline.com/journals/cjas20
+  color: "#a4262c"
+
+"RBRS":
+  url: https://ens.edu.br/rbrs
+  color: "#7b3fa0"
+
+"IJHPM":
+  url: https://www.ijhpm.com/
+  color: "#c25e00"
+
+"Entropy":
+  url: https://www.mdpi.com/journal/entropy
+  color: "#2e7d32"
+
+"arXiv":
+  color: "#b31b1b"
+
+"Preprint":
+  color: "#6b6b6b"
