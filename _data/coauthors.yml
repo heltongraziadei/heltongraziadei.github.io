@@ -1,0 +1,6 @@
+# Links for co-authors on the publications page, keyed by lowercase last name.
+# Example:
+# "izbicki":
+#   - firstname: ["Rafael", "R."]
+#     url: https://...
+{}
